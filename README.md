@@ -1,10 +1,12 @@
-# Wi-Fi Analyzer
+<p align="center"><img src="https://raw.githubusercontent.com/marco-cavallo/ha-wifi-analyzer/main/images/banner.png" alt="Wi-Fi Analyzer" width="100%"></p>
 
 **English** · [Italiano](README.it.md)
 
 *Home Assistant integration that finds the best Wi-Fi channel for your home, using the devices you already have as probes.*
 
 *By Marco Cavallo*
+
+[![GitHub release](https://img.shields.io/github/v/release/marco-cavallo/ha-wifi-analyzer?style=for-the-badge)](https://github.com/marco-cavallo/ha-wifi-analyzer/releases) [![HACS Custom](https://img.shields.io/badge/HACS-Custom-41BDF5?style=for-the-badge)](https://hacs.xyz/docs/faq/custom_repositories/) [![License](https://img.shields.io/github/license/marco-cavallo/ha-wifi-analyzer?style=for-the-badge)](LICENSE)
 
 ---
 
@@ -13,6 +15,16 @@
 A Wi-Fi analyzer that lives inside Home Assistant. Instead of walking around with a phone app, it asks the devices already spread across your home to look at the air from their room, then combines what they see into one picture: which channels are crowded, how strong your neighbors are, which channel is the best choice for the whole house, and how your own devices are doing.
 
 No cloud service, no extra hardware required, no Python dependencies.
+
+## Screenshots
+
+<p align="center"><img src="https://raw.githubusercontent.com/marco-cavallo/ha-wifi-analyzer/main/images/wifi-overview.png" alt="Whole-home view: current and recommended channel, advice and the channel spectrum." width="100%"></p>
+<p align="center"><em>Whole-home view: current and recommended channel, advice and the channel spectrum.</em></p>
+
+<p align="center"><img src="https://raw.githubusercontent.com/marco-cavallo/ha-wifi-analyzer/main/images/wifi-devices.png" alt="The signal of each of your Wi-Fi devices, as Home Assistant already sees it." width="100%"></p>
+<p align="center"><em>The signal of each of your Wi-Fi devices, as Home Assistant already sees it.</em></p>
+
+<sub>Screenshots taken with demo data.</sub>
 
 ## Probes
 
@@ -108,6 +120,14 @@ If an OpenWrt integration (luci, openwrt, openwrt_ubus) is already configured it
 - The integration does not change the channel on your router: every brand is different. It tells you what to set.
 
 ## Installation
+
+**With one click:**
+
+[![Open in HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=marco-cavallo&repository=ha-wifi-analyzer&category=integration)
+
+after installing and restarting:
+
+[![Add integration](https://my.home-assistant.io/badges/config_flow_start.svg)](https://my.home-assistant.io/redirect/config_flow_start/?domain=wifi_analyzer)
 
 HACS → Integrations → ⋮ → Custom repositories → `https://github.com/marco-cavallo/ha-wifi-analyzer` (category: Integration). Install, restart Home Assistant, then Settings → Devices & services → Add integration → **Wi-Fi Analyzer**.
 
